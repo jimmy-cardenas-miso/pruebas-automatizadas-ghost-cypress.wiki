@@ -1,3 +1,12 @@
+## Integrantes
+
+| Nombre | Correo |
+| --- | --- |
+| Mauricio Corredor | malec@uniandes.edu.co |
+| Ricardo Arango | r.arango@uniandes.edu.co |
+| Darwin Moreno | d.moreno11@uniandes.edu.co |
+| Jimmy Cárdenas | ja.cardenas3388@uniandes.edu.co |
+
 ## Funcionalidades
 * Posts
 * Pages
